@@ -1,0 +1,42 @@
+This is for SINGAPORE (SG)
+MIN_LAT = 1.25
+MAX_LAT = 1.47
+
+MIN_LNG = 103.60
+MAX_LNG = 104.05
+
+
+This is for japan: (tokyo)
+MIN_LAT = 35.55
+MAX_LAT = 35.80
+
+MIN_LNG = 139.55
+MAX_LNG = 139.95
+
+(kyoto):
+MIN_LAT = 34.98
+MAX_LAT = 35.08
+
+MIN_LNG = 135.70
+MAX_LNG = 135.80
+
+nagoya:
+MIN_LAT = 35.05
+MAX_LAT = 35.25
+MIN_LNG = 136.75
+MAX_LNG = 137.05
+
+
+## THAILAND:
+This is for bangkok:
+MIN_LAT = 13.55
+MAX_LAT = 13.90
+
+MIN_LNG = 100.30
+MAX_LNG = 100.80
+
+Phuket: 
+MIN_LAT = 7.80
+MAX_LAT = 8.05
+MIN_LNG = 98.25
+MAX_LNG = 98.40
